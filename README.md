@@ -46,6 +46,7 @@ you press **Install** on that card, or by itself at night with **Install updates
 - [docs/install.md](docs/install.md): installing, per device, and adding it to Home Assistant
 - [docs/privacy.md](docs/privacy.md): every permission the app asks for, and why
 - [docs/building.md](docs/building.md): building the APK yourself
+- [docs/dev-emulator.md](docs/dev-emulator.md): developing on an Android emulator, pushing new builds to it
 - [docs/plan.md](docs/plan.md): how it fits together
 - [docs/screen-protocol.md](docs/screen-protocol.md): the screen link between the app and `echod`
 
