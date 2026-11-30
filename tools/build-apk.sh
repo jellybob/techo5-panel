@@ -35,7 +35,7 @@
 set -eu
 
 # Where a release build updates from: the latest release's downloads (version.json and the APK).
-PUBLIC_UPDATE_URL=https://github.com/HuskerMinion/techo5-panel/releases/latest/download
+PUBLIC_UPDATE_URL=https://github.com/jellybob/techo5/releases/latest/download
 # Both ABIs: arm64 for 64-bit tablets, armv7 for the 32-bit ones (Fire OS) and Androids before 64-bit.
 ABIS="arm64-v8a armeabi-v7a"
 # The app's minSdkVersion (Android 8.0: the foreground service and its notification channel need it).

@@ -27,10 +27,10 @@
 # carries any other echod than the attested pair.
 set -eu
 
-REPO=HuskerMinion/techo5-panel
-CORE=HuskerMinion/techo5
+REPO=jellybob/techo5-panel
+CORE=jellybob/techo5
 WORKFLOW=.github/workflows/build.yml
-PUBLIC_UPDATE_URL=https://github.com/$REPO/releases/latest/download
+PUBLIC_UPDATE_URL=https://github.com/$CORE/releases/latest/download
 ABIS="arm64-v8a armeabi-v7a"
 
 here=$(cd "$(dirname "$0")/.." && pwd)
@@ -87,7 +87,7 @@ if [ ! -f "$plan" ]; then
 	published=""
 	for remote in $(git -C "$techo5" remote); do
 		case "$(git -C "$techo5" remote get-url "$remote")" in
-		*github.com[:/]HuskerMinion/techo5 | *github.com[:/]HuskerMinion/techo5.git)
+		*github.com[:/]jellybob/techo5 | *github.com[:/]jellybob/techo5.git)
 			if [ -n "$(git -C "$techo5" branch -r --contains "$commit" --list "$remote/*")" ]; then
 				published=$remote
 			fi
